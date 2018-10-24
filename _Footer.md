@@ -1,0 +1,1 @@
+<img src="https://github.com/melvinmajor/TodoList/blob/master/doc/TodoList-icon.png" width="64" height="64" /> - **TodoList** by _Melvin Campos Casares, Maxime Liber and Hubert Van De Walle_
