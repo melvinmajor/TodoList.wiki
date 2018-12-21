@@ -43,8 +43,11 @@ java -jar bin/todolist-gui-0.1.jar
 Available launch arguments:
 
 -h | --help : Print this message
+
 -s | --save : Save arguments to a file for next time
+
 -p | --port : Set the server port
+
 -H | --host : Set the server host
 
 Once the CLI is successfuly launched, you'll be prompted to enter one of the following commands.
@@ -63,8 +66,11 @@ Once the CLI is successfuly launched, you'll be prompted to enter one of the fol
 Available launch arguments:
 
 -h | --help : Print this message
+
 -s | --save : Save arguments to a file for next time
+
 -p | --port : Set the server port
+
 -H | --http-port : Enables and set the http server port
 
 ## How to use the GUI
